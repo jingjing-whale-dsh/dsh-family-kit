@@ -1,0 +1,8 @@
+{
+  "name": "@local/dsh-mailbox-nudge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "description": "信箱有新留言时，在下一轮开头提醒一句（不唤醒、不冒充他）"
+}
